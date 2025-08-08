@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Javascript Array Swap</h2>
+    <p>Click the button to sort the list in ascending and descending or to sort words and reverse words</p>
+    <button onclick="ascending()">Ascending</button>
+    <button onclick="descending()">Descending</button>
+    <button onclick="sortWords()">Sort fruits</button>
+    <button onclick="reverseWords()">Reverse fruits</button>
+    <p id="result"></p>
+    <p id="result2"></p>
+
+    <script>
+        var num = [78,54,90,12,4,678,8,1,54]
+        var fruits = ["banana","apple",'grape','pear','pineapple']
+
+        document.getElementById("result").innerHTML = num
+
+        function ascending(){
+            num.sort(function (a,b){return a-b})
+
+            document.getElementById("result").innerHTML = num
+
+        }
+
+        function descending(){
+            num.sort(function (a,b){return b-a})
+
+            document.getElementById("result").innerHTML = num
+            
+        }
+
+        function sortWords(){
+            fruits.sort()
+
+            document.getElementById("result2").innerHTML = fruits
+        }
+
+        function reverseWords(){
+            fruits.reverse()
+            
+            document.getElementById("result2").innerHTML = fruits
+        }
+        
+    </script>
+</body>
+</html>

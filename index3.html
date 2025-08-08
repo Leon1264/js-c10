@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Javascript Eval Function</h2>
+
+    <p>Click the button to evaluate the JS code</p>
+    <p id="result"></p>
+
+    <button onclick="fun1()">Try It!!!</button>
+
+    <script>
+        function fun1(){
+            var x = 45
+            var y = 6
+            var a = eval("x+y")+"<br>"
+            var b = eval("x-y")+"<br>"
+            var c = eval("2*2")+"<br>"
+
+            var d = a+b+c
+            document.getElementById("result").innerHTML=d
+        }
+    </script>
+</body>
+</html>
